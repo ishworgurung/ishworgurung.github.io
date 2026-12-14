@@ -1,5 +1,6 @@
 ---
 title: "Interesting links #7"
+archive: true
 ---
 
 # 📝 TL;DR

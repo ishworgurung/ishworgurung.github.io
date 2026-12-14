@@ -1,5 +1,6 @@
 ---
 title: "OpenBSD doas"
+archive: true
 ---
 
 *Note: I wrote this post in July 2015 on the System Administrator Appreciation Day. I got a lot of web search hits on this page at the 
@@ -34,7 +35,7 @@ when the elevation occurs.
     
     permit keepenv {ENV PS1 SSH_AUTH_SOCK} :wheel
     
-### 📌 Allow the user bob to run /bin/sh as fred 
+### 📌 Allow the user bob to run /bin/sh as fred
 
     permit bob as fred cmd /bin/sh
     

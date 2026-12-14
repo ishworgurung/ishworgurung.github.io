@@ -1,5 +1,6 @@
 ---
 title: "Interesting links #3"
+archive: true
 ---
 
 🐝 [Linux Extended BPF (eBPF) Tracing Tools](http://www.brendangregg.com/ebpf.html)

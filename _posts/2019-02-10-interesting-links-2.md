@@ -1,5 +1,6 @@
 ---
 title: "Interesting links #2"
+archive: true
 ---
 
 🔗 [Skylake bug: a detective story](https://tech.ahrefs.com/skylake-bug-a-detective-story-ab1ad2beddcd)

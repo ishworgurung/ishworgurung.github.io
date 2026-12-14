@@ -1,5 +1,6 @@
 ---
 title: "Interesting links #6"
+archive: true
 ---
 
 🔗 [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible)

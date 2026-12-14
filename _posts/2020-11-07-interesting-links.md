@@ -1,5 +1,6 @@
 ---
 title: "Interesting links"
+archive: true
 ---
 
 ---

@@ -1,0 +1,106 @@
+{
+  "src": "/assets/audio/posts/an-exploration-of-the-vmm-in-10-20-30-years.mp3",
+  "words": "/assets/audio/posts/an-exploration-of-the-vmm-in-10-20-30-years.words.json",
+  "duration": 3064.9,
+  "bytes": 18390035,
+  "voice": "Kokoro bm_george",
+  "hash": "7ae21e721ef9ea13",
+  "chapters": [
+    {
+      "t": 0.0,
+      "title": "Introduction",
+      "id": null,
+      "level": 2
+    },
+    {
+      "t": 48.93,
+      "title": "The limits of prediction",
+      "id": "-the-limits-of-prediction",
+      "level": 2
+    },
+    {
+      "t": 149.85,
+      "title": "The thread through all three horizons",
+      "id": "-the-thread-through-all-three-horizons",
+      "level": 2
+    },
+    {
+      "t": 194.65,
+      "title": "2036: a much better VM",
+      "id": "-2036-a-much-better-vm",
+      "level": 2
+    },
+    {
+      "t": 541.1,
+      "title": "Forking an agent, step by step",
+      "id": "forking-an-agent-step-by-step",
+      "level": 3
+    },
+    {
+      "t": 904.5,
+      "title": "My rough guesses for the numbers",
+      "id": "my-rough-guesses-for-the-numbers",
+      "level": 3
+    },
+    {
+      "t": 917.2,
+      "title": "Objections to my own thesis",
+      "id": "objections-to-my-own-thesis",
+      "level": 3
+    },
+    {
+      "t": 1008.83,
+      "title": "Moving a workload between ISAs",
+      "id": "moving-a-workload-between-isas",
+      "level": 3
+    },
+    {
+      "t": 1242.88,
+      "title": "The unit: a cell",
+      "id": "the-unit-a-cell",
+      "level": 3
+    },
+    {
+      "t": 1575.03,
+      "title": "2046: the VM disappears",
+      "id": "-2046-the-vm-disappears",
+      "level": 2
+    },
+    {
+      "t": 2351.3,
+      "title": "2056: the guarantee layer",
+      "id": "️-2056-the-guarantee-layer",
+      "level": 2
+    },
+    {
+      "t": 2367.87,
+      "title": "Limits that do not change",
+      "id": "limits-that-do-not-change",
+      "level": 3
+    },
+    {
+      "t": 2766.57,
+      "title": "Four scenarios, which will blend",
+      "id": "four-scenarios-which-will-blend",
+      "level": 3
+    },
+    {
+      "t": 2890.47,
+      "title": "The arc",
+      "id": "️-the-arc",
+      "level": 2
+    },
+    {
+      "t": 2896.52,
+      "title": "Events that could break this picture",
+      "id": "-events-that-could-break-this-picture",
+      "level": 2
+    },
+    {
+      "t": 2928.32,
+      "title": "The takeaway",
+      "id": "-the-takeaway",
+      "level": 2
+    }
+  ]
+}

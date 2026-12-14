@@ -1,5 +1,6 @@
 ---
 title: "Nomad scheduler"
+archive: true
 ---
 
 ✨ **Disclaimer: I do not work for Hashicorp**

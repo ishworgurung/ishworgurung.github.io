@@ -1,10 +1,10 @@
 {
   "src": "/assets/audio/posts/microvms-from-scratch-is-out.mp3",
   "words": "/assets/audio/posts/microvms-from-scratch-is-out.words.json",
-  "duration": 321.1,
-  "bytes": 1927513,
+  "duration": 318.6,
+  "bytes": 1912681,
   "voice": "Kokoro bm_george",
-  "hash": "73b4f17ae2d191d0",
+  "hash": "2a41a0b8714a7d65",
   "chapters": [
     {
       "t": 0.0,
@@ -37,7 +37,7 @@
       "level": 2
     },
     {
-      "t": 269.47,
+      "t": 267.17,
       "title": "Where to go next",
       "id": "-where-to-go-next",
       "level": 2

@@ -89,6 +89,8 @@ def find_posts(only: list[str], site: Path) -> list[dict]:
             continue
         year, slug = m.groups()
         fm = front_matter(md)
+        if fm.get("archive", "").lower() in ("true", "yes"):
+            continue  # archived posts are not built, so they get no audio
         if only:
             if slug not in only:
                 continue
@@ -98,7 +100,7 @@ def find_posts(only: list[str], site: Path) -> list[dict]:
         posts.append({"slug": slug, "md": md, "html": html})
     missing = set(only) - {p["slug"] for p in posts}
     if missing:
-        sys.exit(f"no such post: {', '.join(sorted(missing))}")
+        sys.exit(f"no such post (or it is archived): {', '.join(sorted(missing))}")
     return posts
 
 
@@ -411,14 +413,14 @@ def encode_mp3(audio, out: Path, title: str):
 
 
 def prune(keep: set[str]):
-    """Delete audio for posts that are gone or no longer have `audio: true`."""
+    """Delete audio for posts that are gone, archived, or no longer have `audio: true`."""
     for meta in sorted(DATA_DIR.glob("*.json")):
         slug = meta.stem
         if slug in keep:
             continue
         for f in (meta, AUDIO_DIR / f"{slug}.mp3", AUDIO_DIR / f"{slug}.words.json"):
             f.unlink(missing_ok=True)
-        print(f"tts: {slug}: removed (post is gone or no longer has `audio: true`)")
+        print(f"tts: {slug}: removed (post is gone, archived, or no longer has `audio: true`)")
 
 
 # --------------------------------------------------------------------------

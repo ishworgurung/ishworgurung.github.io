@@ -1,5 +1,6 @@
 ---
 title: "Introducing interesting links"
+archive: true
 ---
 
 I will be posting series of interesting articles and posts from the internet once or twice a week on dated pages that have the title *Interesting links*.

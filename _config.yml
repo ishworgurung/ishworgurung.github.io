@@ -172,6 +172,7 @@ exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
+  - editorial
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache

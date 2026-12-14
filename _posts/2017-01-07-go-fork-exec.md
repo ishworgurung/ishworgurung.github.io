@@ -1,5 +1,6 @@
 ---
 title: "Go fork/exec"
+archive: true
 ---
 
 Go's [`os`](https://golang.org/pkg/os/) package exposes a convenient way to fork and exec.
