@@ -55,7 +55,7 @@ So I am treating this one as a *live edition*. My plan is to keep going back: re
   <figcaption>The loop I plan to keep running. It is a plan and an intention, not a timetable.</figcaption>
 </figure>
 
-This is the second edition, from November 2026. It is a fast-iterated cut of the first, and I would rather ship and keep improving than wait for perfect. It will still have mistakes. If you find one, or something is unclear, or a section should go deeper, please tell me. The Leanpub page has a way to contact me, and your notes feed straight into the next revision.
+This is the fourth edition, from December 2026. I would rather ship and keep improving than wait for perfect, so it will still have mistakes. If you find one, or something is unclear, or a section should go deeper, please tell me. The Leanpub page has a way to contact me, and your notes feed straight into the next revision.
 
 ## 📚 Where to go next
 
@@ -65,4 +65,4 @@ This is the second edition, from November 2026. It is a fast-iterated cut of the
 
 Thank you for reading, and if you build a microVM of your own, I would love to hear how it went.
 
-> Point-in-time (21 November 2026): second edition, as listed on Leanpub and Gumroad today. The price, the formats and each store's terms are theirs and can change, so check the book's page for the current details.
+> Point-in-time (14 December 2026): fourth edition, as listed on Leanpub and Gumroad today. The price, the formats and each store's terms are theirs and can change, so check the book's page for the current details.
