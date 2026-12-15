@@ -505,6 +505,63 @@ article .profile .more-info {
     color: var(--global-text-color-light);
   }
 
+  // Variant where the photo leads: a wide photo, and the quote set as an
+  // epigraph rather than a card. The quote drops the card's box, shadow and
+  // big opening mark, takes a thin rule in the theme colour, and sits on the
+  // photo's bottom edge so the two read as one composition.
+  &.quote-with-photo--photo-lead {
+    --quote-photo-width: 58%;
+
+    .quote-row {
+      gap: 2rem;
+    }
+
+    // The quote no longer stretches to the photo's height, so the photo
+    // keeps its own proportions, whatever image a post uses.
+    .quote-photo {
+      aspect-ratio: auto;
+
+      img {
+        position: static;
+        display: block;
+        height: auto;
+      }
+    }
+
+    blockquote {
+      align-self: end;
+      background: none;
+      border: 0;
+      border-left: 2px solid var(--global-theme-color);
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0.15em 0 0.15em 1.1em;
+      font-size: 1.3rem;
+      line-height: 1.45;
+
+      &::before {
+        content: none;
+      }
+
+      // The body's paragraph line-height is set for running text and is too
+      // loose for a three-line epigraph.
+      p {
+        line-height: 1.45;
+        margin-bottom: 0;
+      }
+
+      p:last-child:not(:first-child) {
+        margin-top: 0.7em;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      blockquote {
+        font-size: 1.15rem;
+      }
+    }
+  }
+
   @media (max-width: 575.98px) {
     .quote-row {
       grid-template-columns: 1fr;

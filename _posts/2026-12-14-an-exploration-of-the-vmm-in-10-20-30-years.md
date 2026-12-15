@@ -5,14 +5,23 @@ og_image: /assets/img/posts/2026-12-14-vmm-banner.png
 description: "An exploration, not a prediction: what a virtual machine monitor could look like in 2036, 2046 and 2056, built around three responsibilities that every era of virtualisation has carried."
 ---
 
-<figure class="post-figure">
+<div class="quote-with-photo quote-with-photo--photo-lead" markdown="1">
+
+<div class="quote-row" markdown="1">
+
+<figure class="quote-photo">
   <img src="/assets/img/posts/2026-12-14-grace-hopper-1978.jpg" width="782" height="410" alt="Black-and-white photograph of Grace Hopper in her naval uniform, arms folded, standing in front of the cabinets of a DEC PDP-11 computer, with tape reels on top and a badge reading You're the Boss.">
-  <figcaption>Grace Hopper in her office in Washington DC, 1978. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grace_Murray_Hopper,_in_her_office_in_Washington_DC,_1978,_%C2%A9Lynn_Gilbert.jpg">Lynn Gilbert</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped.</figcaption>
 </figure>
 
 > "The most dangerous phrase in the language is, 'We've always done it this way.'"
 >
 > — Rear Admiral Grace Hopper
+
+</div>
+
+<p class="quote-credit">Grace Hopper in her office in Washington DC, 1978. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grace_Murray_Hopper,_in_her_office_in_Washington_DC,_1978,_%C2%A9Lynn_Gilbert.jpg">Lynn Gilbert</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped.</p>
+
+</div>
 
 What would a virtual machine monitor look like if it were ten years ahead of everything we have today? What about twenty years ahead? Thirty?
 

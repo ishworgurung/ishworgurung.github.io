@@ -3,7 +3,7 @@ title: "Gradually, then suddenly: AI and the 10× attacker"
 audio: true
 ---
 
-<div class="quote-with-photo" markdown="1">
+<div class="quote-with-photo quote-with-photo--photo-lead" markdown="1">
 
 <div class="quote-row" markdown="1">
 
