@@ -1,10 +1,10 @@
 {
   "src": "/assets/audio/posts/microvms-from-scratch-is-out.mp3",
   "words": "/assets/audio/posts/microvms-from-scratch-is-out.words.json",
-  "duration": 318.6,
-  "bytes": 1912681,
+  "duration": 324.0,
+  "bytes": 1944646,
   "voice": "Kokoro bm_george",
-  "hash": "2a41a0b8714a7d65",
+  "hash": "cfc17a6a472a8c78",
   "chapters": [
     {
       "t": 0.0,
@@ -13,31 +13,31 @@
       "level": 2
     },
     {
-      "t": 35.7,
+      "t": 36.25,
       "title": "Why I wrote it",
       "id": "-why-i-wrote-it",
       "level": 2
     },
     {
-      "t": 77.7,
+      "t": 78.25,
       "title": "What is in it",
       "id": "-what-is-in-it",
       "level": 2
     },
     {
-      "t": 175.8,
+      "t": 176.35,
       "title": "The code is open",
       "id": "-the-code-is-open",
       "level": 2
     },
     {
-      "t": 208.5,
+      "t": 209.05,
       "title": "A live edition",
       "id": "-a-live-edition",
       "level": 2
     },
     {
-      "t": 267.17,
+      "t": 267.72,
       "title": "Where to go next",
       "id": "-where-to-go-next",
       "level": 2
