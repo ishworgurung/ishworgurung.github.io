@@ -7,9 +7,9 @@
 // The site's three typefaces. DejaVu Sans is the last stop in every stack: it fills
 // in symbols the others lack (see the @font-face in assets/css/main.scss).
 :root {
-  --font-body: "Crimson Pro", Georgia, "Times New Roman", "DejaVu Sans", serif;
-  --font-heading: "Source Sans 3", "Helvetica Neue", Arial, "DejaVu Sans", sans-serif;
-  --font-mono: "JetBrains Mono", "DejaVu Sans", ui-monospace, monospace;
+  --font-body: "IBM Plex Sans", system-ui, "DejaVu Sans", sans-serif;
+  --font-heading: "Schibsted Grotesk", "Helvetica Neue", Arial, "DejaVu Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", "DejaVu Sans", ui-monospace, monospace;
 }
 
 body {
@@ -24,6 +24,22 @@ h5,
 h6,
 .post-title {
   font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1,
+.post-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+article p,
+article li {
+  line-height: 1.7;
 }
 
 code,

@@ -7,10 +7,10 @@
 html {
   background-color: #fbfaf7;
   // Larger base size for long-form reading; everything sized in rem scales with it.
-  font-size: 125%; // 20px
+  font-size: 100%; // 16px: IBM Plex Sans runs large for its size
 
   @media (min-width: 1400px) {
-    font-size: 131.25%; // 21px
+    font-size: 106.25%; // 17px
   }
 }
 
